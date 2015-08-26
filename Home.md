@@ -7,6 +7,7 @@ A simple [ASCII](http://www.ascii-codes.com/) [Roguelike](https://en.wikipedia.o
 * Orcs that move randomly around
 * Orcs move towards you when close by
 * Kill Orcs with a single blow
+* Take ten Orc hits before you die
 * Procedurally generated rooms
 * Has a splash screen
 * Descriptions of entities
@@ -18,5 +19,8 @@ A simple [ASCII](http://www.ascii-codes.com/) [Roguelike](https://en.wikipedia.o
 * Uses a [Component Based Entity Model](https://en.wikipedia.org/wiki/Entity_component_system)
 
 ## Upcoming Features
-* Multiple levels accessible through up/down stairs
-* More colour!
+* Equipment
+** Gone are the days that you one-hit Orcs with your bare hands
+** Equippable Weapons, armour, rings, etc which drop upon death and can be inspected
+** See them in a new Equipment Window for details of what they do
+** Use your weapons to slay your foes or defend their blows
