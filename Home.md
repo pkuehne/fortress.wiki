@@ -20,7 +20,13 @@ A simple [ASCII](http://www.ascii-codes.com/) [Roguelike](https://en.wikipedia.o
 
 ## Upcoming Features
 * Equipment
-** Gone are the days that you one-hit Orcs with your bare hands
-** Equippable Weapons, armour, rings, etc which drop upon death and can be inspected
-** See them in a new Equipment Window for details of what they do
-** Use your weapons to slay your foes or defend their blows
+    * Gone are the days that you one-hit Orcs with your bare hands
+    * Equippable Weapons, armour, rings, etc which drop upon death and can be inspected
+    * See them in a new Equipment Window for details of what they do
+    * Use your weapons to slay your foes or defend their blows
+* Loading/Saving
+    * In the middle of a game, but your train is arriving? Save it! Then reload it! Without issues!
+* Editable Pre-fabs
+    * Orcs are no longer hard-coded
+    * Quickly generate new monsters
+    * Create new weapons, armour, shields, etc 
