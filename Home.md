@@ -24,6 +24,11 @@ A simple [ASCII](http://www.ascii-codes.com/) [Roguelike](https://en.wikipedia.o
     * Equippable Weapons, armour, rings, etc which drop upon death and can be inspected
     * See them in a new Equipment Window for details of what they do
     * Use your weapons to slay your foes or defend their blows
+* Basic FOV
+    * So you can only see around you in a 3 tile radius, but it's better than specs
+    * You can't see what you haven't visited, clairvoyance is gone...
+
+## Planned Features
 * Loading/Saving
     * In the middle of a game, but your train is arriving? Save it! Then reload it! Without issues!
 * Editable Pre-fabs
